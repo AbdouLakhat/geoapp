@@ -7,7 +7,24 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
 <body class="container mt-4">
-
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">Navbar</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href={{route('lieux.index')}}>Liste des lieux</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href={{route('type.index')}}>Liste des types  lieux</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
 <div class="d-flex justify-content-between align-items-center mb-3">
     <h1>Liste des Lieux</h1>
     <a href="{{ route('lieux.create') }}" class="btn btn-success">+ Ajouter un lieu</a>
@@ -33,7 +50,7 @@
             <td>{{ $lieu->nom }}</td>
             <td>{{ $lieu->latitude }}</td>
             <td>{{ $lieu->longitude }}</td>
-            <td>{{ $lieu->type }}</td>
+            <td>{{ $lieu->type->libelle}}</td>
             <td>
                 {{-- Modifier --}}
                 <a href="{{ route('lieux.edit', $lieu->id) }}" class="btn btn-warning btn-sm">Modifier</a>

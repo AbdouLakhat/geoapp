@@ -12,6 +12,6 @@ class lieuxmodelSeeders extends Seeder
      */
     public function run(): void
     {
-        //
+        
     }
 }

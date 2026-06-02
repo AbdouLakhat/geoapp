@@ -14,6 +14,6 @@ class TypeSeeder extends Seeder
     public function run(): void
     {
         Type::create(['libelle'=>'Restaurant']);;
-        Type::create(['libelle'=>'transport']);;
+        Type::create(['libelle'=>'transport']);
     }
 }

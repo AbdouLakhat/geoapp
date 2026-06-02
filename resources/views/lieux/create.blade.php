@@ -15,22 +15,41 @@
 
     <div class="mb-3">
         <label for="nom" class="form-label">Nom :</label>
-        <input type="text" name="nom" id="nom" class="form-control" required>
+        <input type="text" name="nom" id="nom" class="form-control @error('nom') is-invalid @enderror" value="{{ old('nom') }}">
+        @error('nom')
+        <div class="invalid-feedback">{{ $message }}</div>
+        @enderror
     </div>
 
     <div class="mb-3">
         <label for="latitude" class="form-label">Latitude :</label>
-        <input type="number" step="any" name="latitude" id="latitude" class="form-control" required>
+        <input type="number" step="any" name="latitude" id="latitude" class="form-control @error('latitude') is-invalid @enderror" value="{{ old('latitude') }}">
+        @error('latitude')
+        <div class="invalid-feedback">{{ $message }}</div>
+        @enderror
     </div>
 
     <div class="mb-3">
         <label for="longitude" class="form-label">Longitude :</label>
-        <input type="number" step="any" name="longitude" id="longitude" class="form-control" required>
+        <input type="number" step="any" name="longitude" id="longitude" class="form-control @error('longitude') is-invalid @enderror" value="{{ old('longitude') }}">
+        @error('longitude')
+        <div class="invalid-feedback">{{ $message }}</div>
+        @enderror
     </div>
 
     <div class="mb-3">
         <label for="type" class="form-label">Type :</label>
-        <input type="text" name="type" id="type" class="form-control" required>
+        <select class="form-control @error('type') is-invalid @enderror" name="type" id="type">
+            <option value="">-- Sélectionner un type --</option>
+            @foreach ($type as $t)
+                <option value="{{ $t->id }}" {{ old('type') == $t->id ? 'selected' : '' }}>
+                    {{ $t->libelle }}
+                </option>
+            @endforeach
+        </select>
+        @error('type')
+        <div class="invalid-feedback">{{ $message }}</div>
+        @enderror
     </div>
 
     <button type="submit" class="btn btn-success">Enregistrer</button>

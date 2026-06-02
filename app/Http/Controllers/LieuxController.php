@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Models\Lieuxmodel;
+use App\Models\Type;
 use Illuminate\Http\Request;
 
 class LieuxController extends Controller
@@ -21,7 +22,8 @@ class LieuxController extends Controller
      */
     public function create()
     {
-        return view('lieux.create');
+        $type = Type::all();
+        return view('lieux.create', compact('type'));
     }
 
     /**
@@ -29,15 +31,25 @@ class LieuxController extends Controller
      */
     public function store(Request $request)
     {
+        $request->validate([
+            'nom' => 'required|string|max:255',
+            'latitude' => 'required|numeric',
+            'longitude' => 'required|numeric',
+            'type' => 'required|exists:types,id',
+        ]);
+
         $lieu = new Lieuxmodel();
         $lieu->nom       = $request->input('nom');
         $lieu->latitude  = $request->input('latitude');
         $lieu->longitude = $request->input('longitude');
-        $lieu->type      = $request->input('type');
+        $lieu->type_id   = $request->input('type');
+
+
         $lieu->save();
 
-        return redirect()->route('lieux.index')->with('success', " lieux ajouté avec succé");
+        return redirect()->route('lieux.index')->with('success', "Lieu ajouté avec succès");
     }
+
 
     /**
      * Display the specified resource.

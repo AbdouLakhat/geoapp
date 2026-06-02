@@ -11,4 +11,8 @@ class Lieuxmodel extends Model
     protected $table = 'lieux';
 
     protected $fillable = ['nom', 'latitude', 'longitude', 'type'];
+    public function type()
+    {
+        return $this->belongsTo(Type::class, 'type_id');
+    }
 }

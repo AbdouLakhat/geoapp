@@ -31,7 +31,7 @@
 
     <div class="mb-3">
         <label for="type" class="form-label">Type :</label>
-        <input type="text" name="type" id="type" class="form-control" value="{{ $lieu->type }}" required>
+        <input type="text" name="type" id="type" class="form-control" value="{{ $lieu->type->libelle }}" required>
     </div>
 
     <button type="submit" class="btn btn-warning">Mettre à jour</button>

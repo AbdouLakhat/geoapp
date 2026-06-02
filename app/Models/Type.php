@@ -9,5 +9,6 @@ class Type extends Model
 {
     use hasFactory;
     protected $table = 'types';
-    protected $fillable = ['libelle'];
+    protected $fillable = ['libelle', 'image'];
+
 }
