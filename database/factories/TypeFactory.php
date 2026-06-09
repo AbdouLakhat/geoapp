@@ -19,6 +19,7 @@ class TypeFactory extends Factory
     {
         return [
             'libelle' => fake()->word(),
+            'image' => fake()->imageUrl(),
         ];
     }
 }

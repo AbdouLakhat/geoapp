@@ -23,6 +23,7 @@ class lieuxmodelFactory extends Factory
             'latitude' => fake()->latitude(),
             'longitude' => fake()->longitude(),
             'type_id'=>Type::factory(),
+            'image'=>fake()->imageUrl(),
         ];
     }
 }

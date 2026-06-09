@@ -52,6 +52,7 @@
         <th>Latitude</th>
         <th>Longitude</th>
         <th>Type</th>
+        <th>Image</th>
         <th>Actions</th>
     </tr>
     <tbody>
@@ -61,6 +62,9 @@
             <td>{{ $lieu->latitude }}</td>
             <td>{{ $lieu->longitude }}</td>
             <td>{{ $lieu->type->libelle}}</td>
+            <td>
+                <img src="{{ asset('storage/' . $lieu->image) }}" alt="{{ $lieu->libelle }}" style="width: 60px; height: 60px; object-fit: cover;" class="img-thumbnail">
+            </td>
             <td>
                 {{-- Modifier --}}
                 <a href="{{ route('lieux.edit', $lieu->id) }}" class="btn btn-warning btn-sm">Modifier</a>

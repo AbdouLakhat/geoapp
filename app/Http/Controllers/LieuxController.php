@@ -36,6 +36,8 @@ class LieuxController extends Controller
             'latitude' => 'required|numeric',
             'longitude' => 'required|numeric',
             'type' => 'required|exists:types,id',
+            'image' => 'required|image|mimes:jpeg,png,jpg,gif'
+
         ]);
 
         $lieu = new Lieuxmodel();
@@ -43,8 +45,8 @@ class LieuxController extends Controller
         $lieu->latitude  = $request->input('latitude');
         $lieu->longitude = $request->input('longitude');
         $lieu->type_id   = $request->input('type');
-
-
+        $path = $request->file('image')->store('images', 'public');
+        $lieu->image = $path;
         $lieu->save();
 
         return redirect()->route('lieux.index')->with('success', "Lieu ajouté avec succès");
@@ -78,7 +80,11 @@ class LieuxController extends Controller
         $lieu->nom       = $request->input('nom');
         $lieu->latitude  = $request->input('latitude');
         $lieu->longitude = $request->input('longitude');
-        $lieu->type      = $request->input('type');
+        $lieu->type_id    = $request->input('type');
+        if ($request->hasFile('image')) {
+            $path = $request->file('image')->store('images', 'public');
+            $lieu->image = $path;
+        }
         $lieu->save();
 
         return redirect()->route('lieux.index');

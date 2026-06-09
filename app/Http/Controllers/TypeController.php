@@ -46,10 +46,12 @@ class TypeController extends Controller
     /**
      * Display the specified resource.
      */
-    public function show(string $id)
+    public function show(string $id,Request $request)
     {
         $t = Type::findOrFail($id);
-        return view('type.show', compact('t'));
+        $t->libelle     = $request->input('libelle');
+
+        return redirect()->route('type.index');
     }
 
     /**

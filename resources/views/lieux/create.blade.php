@@ -10,7 +10,7 @@
 
 <h1 class="mb-4">Ajouter un nouveau lieu</h1>
 
-<form action="{{ route('lieux.store') }}" method="POST" style="max-width: 500px">
+<form action="{{ route('lieux.store') }}" method="POST"  enctype="multipart/form-data" style="max-width: 500px">
     @csrf
 
     <div class="mb-3">
@@ -41,6 +41,7 @@
         <label for="type" class="form-label">Type :</label>
         <select class="form-control @error('type') is-invalid @enderror" name="type" id="type">
             <option value="">-- Sélectionner un type --</option>
+
             @foreach ($type as $t)
                 <option value="{{ $t->id }}" {{ old('type') == $t->id ? 'selected' : '' }}>
                     {{ $t->libelle }}
@@ -48,6 +49,13 @@
             @endforeach
         </select>
         @error('type')
+        <div class="invalid-feedback">{{ $message }}</div>
+        @enderror
+    </div>
+    <div class="mb-3">
+        <label for="image" class="form-label">Image :</label>
+        <input type="file" name="image" class="form-control @error('image') is-invalid @enderror" value="{{ old('image') }}">
+        @error('image')
         <div class="invalid-feedback">{{ $message }}</div>
         @enderror
     </div>

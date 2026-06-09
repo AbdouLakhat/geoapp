@@ -22,6 +22,10 @@
                     <a class="nav-link" href= {{route('type.index')}}>Liste des types  lieux</a>
                 </li>
             </ul>
+            <form class="d-flex">
+                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                <button class="btn btn-outline-success" type="submit">Search</button>
+            </form>
         </div>
         <!-- Authentication -->
         <form method="POST" action="{{ route('logout') }}">
@@ -66,6 +70,7 @@
                 <img src="{{ asset('storage/' . $t->image) }}" alt="{{ $t->libelle }}" style="width: 60px; height: 60px; object-fit: cover;" class="img-thumbnail">
             </td>
             <td>
+                <a href="{{ route('type.show', $t->id) }}" class="btn btn-info">Lieux</a>
                 {{-- Modifier --}}
                 <a href="{{ route('type.edit', $t->id) }}" class="btn btn-warning btn-sm">Modifier</a>
 

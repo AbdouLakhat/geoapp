@@ -10,7 +10,7 @@
 
 <h1 class="mb-4">Modifier le lieu : {{ $lieu->nom }}</h1>
 
-<form action="{{ route('lieux.update', $lieu->id) }}" method="POST" style="max-width: 500px">
+<form action="{{ route('lieux.update', $lieu->id) }}" method="POST" style="max-width: 500px" enctype="multipart/form-data">
     @csrf
     @method('PUT')
 
@@ -31,7 +31,19 @@
 
     <div class="mb-3">
         <label for="type" class="form-label">Type :</label>
-        <input type="text" name="type" id="type" class="form-control" value="{{ $lieu->type->libelle }}" required>
+        <select class="form-control @error('type') is-invalid @enderror" name="type" id="type">
+            <option value="">-- Sélectionner un type --</option>
+            @php $type = App\Models\Type::all(); @endphp
+            @foreach ($type as $t)
+                <option value="{{ $t->id }}" {{ old('type') == $t->id ? 'selected' : '' }}>
+                    {{ $t->libelle }}
+                </option>
+            @endforeach
+        </select>
+    </div>
+    <div class="mb-3">
+        <label for="image" class="form-label">Image :</label>
+        <input type="file" name="image" class="form-control" value="{{ $t->image }}" >
     </div>
 
     <button type="submit" class="btn btn-warning">Mettre à jour</button>
