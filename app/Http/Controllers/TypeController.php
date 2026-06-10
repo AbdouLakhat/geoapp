@@ -92,6 +92,6 @@ class TypeController extends Controller
     {
         $type = Type::findOrFail($id);
         $lieux = $type->lieux;
-        return view('type.lieupartype', compact('type', 'lieux')); // Envoie à la vue
+        return view('type.lieupartype', compact('type', 'lieux'));
     }
 }
