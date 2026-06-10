@@ -90,8 +90,8 @@ class TypeController extends Controller
     }
     public function lieux(string $id)
     {
-        $type = Type::findOrFail($id);   // Cherche le type par ID
-        $lieux = $type->lieux;           // Récupère tous les lieux de ce type
+        $type = Type::findOrFail($id);
+        $lieux = $type->lieux;
         return view('type.lieupartype', compact('type', 'lieux')); // Envoie à la vue
     }
 }
