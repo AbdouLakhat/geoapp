@@ -70,7 +70,7 @@
                 <img src="{{ asset('storage/' . $t->image) }}" alt="{{ $t->libelle }}" style="width: 60px; height: 60px; object-fit: cover;" class="img-thumbnail">
             </td>
             <td>
-                <a href="{{ route('type.show', $t->id) }}" class="btn btn-info">Lieux</a>
+                <a href="{{ route('type.lieupartype', $t->id) }}" class="btn btn-info btn">Lieux</a>
                 {{-- Modifier --}}
                 <a href="{{ route('type.edit', $t->id) }}" class="btn btn-warning btn-sm">Modifier</a>
 

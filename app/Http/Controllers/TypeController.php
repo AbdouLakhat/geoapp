@@ -88,5 +88,10 @@ class TypeController extends Controller
 
         return redirect()->route('type.index')->with('error', " type supprimé avec succé");
     }
-
+    public function lieux(string $id)
+    {
+        $type = Type::findOrFail($id);   // Cherche le type par ID
+        $lieux = $type->lieux;           // Récupère tous les lieux de ce type
+        return view('type.lieupartype', compact('type', 'lieux')); // Envoie à la vue
+    }
 }
