@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c10da2a0-063a-4b48-9b6f-b7d583c1c9a0" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/geoapp/public/js/api.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/geoapp/public/js/carte.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/geoapp/resources/views/lieux/carte.blade.php" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/geoapp/routes/api.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.editorconfig" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.env.example" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitattributes" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/workflows/qodana_code_quality.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.npmrc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/Http/Controllers/Auth/AuthenticatedSessionController.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/Http/Controllers/Auth/ConfirmablePasswordController.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/Http/Controllers/Auth/EmailVerificationNotificationController.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/Http/Controllers/Auth/EmailVerificationPromptController.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/Http/Controllers/Auth/NewPasswordController.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/Http/Controllers/Auth/PasswordController.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/Http/Controllers/Auth/PasswordResetLinkController.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/Http/Controllers/Auth/RegisteredUserController.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/Http/Controllers/Auth/VerifyEmailController.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/Http/Controllers/Controller.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/Http/Controllers/LieuxController.php" beforeDir="false" afterPath="$PROJECT_DIR$/app/Http/Controllers/LieuxController.php" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/Http/Controllers/ProfileController.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/Http/Requests/Auth/LoginRequest.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/Http/Requests/ProfileUpdateRequest.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/Models/User.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/Providers/AppServiceProvider.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/View/Components/AppLayout.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/app/View/Components/GuestLayout.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/artisan" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/bootstrap/app.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/bootstrap/cache/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/bootstrap/providers.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/composer.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/composer.lock" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/config/app.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/config/auth.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/config/cache.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/config/database.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/config/filesystems.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/config/logging.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/config/mail.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/config/queue.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/config/services.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/config/session.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/database/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/database/factories/UserFactory.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/database/migrations/0001_01_01_000000_create_users_table.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/database/migrations/0001_01_01_000001_create_cache_table.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/database/migrations/0001_01_01_000002_create_jobs_table.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/database/migrations/2026_05_12_200507_create_types_table.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/database/migrations/2026_05_12_201033_create_lieux_table.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/database/seeders/DatabaseSeeder.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/database/seeders/TypeSeeder.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/phpunit.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/postcss.config.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/.htaccess" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/favicon.ico" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/index.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/public/robots.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/qodana.yaml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/css/app.css" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/js/app.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/auth/confirm-password.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/auth/forgot-password.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/auth/login.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/auth/register.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/auth/reset-password.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/auth/verify-email.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/components/application-logo.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/components/auth-session-status.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/components/danger-button.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/components/dropdown-link.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/components/dropdown.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/components/input-error.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/components/input-label.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/components/modal.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/components/nav-link.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/components/primary-button.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/components/responsive-nav-link.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/components/secondary-button.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/components/text-input.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/dashboard.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/layouts/app.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/layouts/guest.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/layouts/navigation.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/profile/edit.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/profile/partials/delete-user-form.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/profile/partials/update-password-form.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/profile/partials/update-profile-information-form.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/type/create.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/type/edit.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/resources/views/welcome.blade.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/routes/auth.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/routes/console.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/storage/app/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/storage/app/private/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/storage/app/public/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/storage/framework/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/storage/framework/cache/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/storage/framework/cache/data/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/storage/framework/sessions/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/storage/framework/testing/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/storage/framework/views/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/storage/logs/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tailwind.config.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/Feature/Auth/AuthenticationTest.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/Feature/Auth/EmailVerificationTest.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/Feature/Auth/PasswordConfirmationTest.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/Feature/Auth/PasswordResetTest.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/Feature/Auth/PasswordUpdateTest.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/Feature/Auth/RegistrationTest.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/Feature/ExampleTest.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/Feature/ProfileTest.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/TestCase.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/Unit/ExampleTest.php" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/vite.config.js" beforeDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings" synchronizationState="SYNCHRONIZE">
+    <pharConfigPath>$PROJECT_DIR$/geoapp/composer.json</pharConfigPath>
+    <execution>
+      <executable path="composer" />
+    </execution>
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="244" />
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="PHP File" />
+        <option value="JavaScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0000000000012004" />
+      <entry key="S30" value="1.0001062782010464" />
+      <entry key="S60" value="1.0103091547233038" />
+      <entry key="M2" value="1.101793891420549" />
+      <entry key="M5" value="1.4724987688172357" />
+      <entry key="M10" value="2.1797014698418593" />
+      <entry key="M15" value="3.1128108081720773" />
+      <entry key="M30" value="8.98775952909544" />
+      <entry key="H1" value="32.52313470323372" />
+      <entry key="H2" value="90.34181044814339" />
+      <entry key="H4" value="172.03079241817477" />
+      <entry key="D1" value="315.6627556709623" />
+      <entry key="W1" value="352.41269079716966" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="9.7881105341004E-236" />
+      <entry key="S10" value="3.1285956169023186E-118" />
+      <entry key="S30" value="6.788645712147047E-40" />
+      <entry key="S60" value="2.6055029672113303E-20" />
+      <entry key="M2" value="1.6141570460819364E-10" />
+      <entry key="M5" value="1.2114054172487658E-4" />
+      <entry key="M10" value="0.011301586803465448" />
+      <entry key="M15" value="0.05643842421620158" />
+      <entry key="M30" value="0.41492661040839945" />
+      <entry key="H1" value="1.7975121717405027" />
+      <entry key="H2" value="5.0239864202341264" />
+      <entry key="H4" value="9.385979290976048" />
+      <entry key="D1" value="16.80084032847253" />
+      <entry key="W1" value="18.666592447702207" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8766057213160351" />
+      <entry key="MS500" value="0.974004268543241" />
+      <entry key="S2" value="0.9934367347173356" />
+      <entry key="S5" value="0.9973695065410157" />
+      <entry key="S10" value="0.9986838871952439" />
+      <entry key="S30" value="0.9996672193874628" />
+      <entry key="S60" value="1.010081824356044" />
+      <entry key="M2" value="1.1016423988699249" />
+      <entry key="M5" value="1.4721745218093778" />
+      <entry key="M10" value="2.1897384066728605" />
+      <entry key="M15" value="3.1675414813174476" />
+      <entry key="M30" value="9.400594012366913" />
+      <entry key="H1" value="34.31845064231709" />
+      <entry key="H2" value="95.36365250804239" />
+      <entry key="H4" value="181.41503840140882" />
+      <entry key="D1" value="332.46312504651365" />
+      <entry key="W1" value="371.07920949396276" />
+    </decayedShown>
+  </component>
+  <component name="PhpWorkspaceProjectConfiguration" interpreter_name="$USER_HOME$/AppData/Local/Microsoft/WinGet/Packages/PHP.PHP.8.4_Microsoft.Winget.Source_8wekyb3d8bbwe/php.exe">
+    <include_path>
+      <path value="$PROJECT_DIR$/geoapp/vendor/composer" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/psr/simple-cache" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/psr/clock" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/psr/http-factory" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/psr/container" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/psr/http-client" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/psr/http-message" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/psr/event-dispatcher" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/psr/log" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/psy/psysh" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/filp/whoops" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/voku/portable-ascii" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/brick/math" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/nette/schema" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/nette/utils" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/nikic/php-parser" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/league/config" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/league/mime-type-detection" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/league/uri" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/league/commonmark" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/league/flysystem-local" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/league/uri-interfaces" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/league/flysystem" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/nesbot/carbon" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/ramsey/collection" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/ramsey/uuid" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/staabm/side-effects-detector" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/vlucas/phpdotenv" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/dflydev/dot-access-data" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/egulias/email-validator" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/laravel/prompts" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/laravel/breeze" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/laravel/serializable-closure" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/laravel/pint" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/laravel/tinker" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/laravel/pail" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/laravel/framework" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/mockery/mockery" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/monolog/monolog" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/myclabs/deep-copy" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/phar-io/version" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/phar-io/manifest" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/phpunit/php-timer" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/phpunit/phpunit" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/phpunit/php-invoker" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/phpunit/php-text-template" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/phpunit/php-file-iterator" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/phpunit/php-code-coverage" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/finder" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/clock" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/deprecation-contracts" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/routing" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/polyfill-php84" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/polyfill-php83" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/polyfill-intl-grapheme" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/css-selector" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/polyfill-intl-normalizer" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/polyfill-php80" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/mailer" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/mime" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/polyfill-ctype" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/error-handler" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/event-dispatcher-contracts" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/polyfill-intl-idn" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/console" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/polyfill-php85" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/event-dispatcher" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/var-dumper" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/http-foundation" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/uid" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/http-kernel" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/translation-contracts" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/service-contracts" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/string" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/translation" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/polyfill-mbstring" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/process" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/symfony/polyfill-uuid" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/theseer/tokenizer" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/doctrine/lexer" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/doctrine/inflector" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/fakerphp/faker" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/hamcrest/hamcrest-php" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/carbonphp/carbon-doctrine-types" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/fruitcake/php-cors" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/phpoption/phpoption" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/ralouphie/getallheaders" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/sebastian/type" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/sebastian/diff" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/sebastian/lines-of-code" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/sebastian/object-enumerator" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/sebastian/comparator" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/sebastian/exporter" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/sebastian/cli-parser" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/sebastian/version" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/sebastian/complexity" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/sebastian/recursion-context" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/sebastian/global-state" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/sebastian/environment" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/sebastian/object-reflector" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/guzzlehttp/uri-template" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/guzzlehttp/psr7" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/guzzlehttp/guzzle" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/guzzlehttp/promises" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/nunomaduro/termwind" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/nunomaduro/collision" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/tijsverkoyen/css-to-inline-styles" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/dragonmantank/cron-expression" />
+      <path value="$PROJECT_DIR$/geoapp/vendor/graham-campbell/result-type" />
+    </include_path>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3EpLQQWGGZ3UIaMO9nw55q8WamT" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;laravel_idea.dialogs.route_server_address_settings.width&quot;: &quot;557&quot;,
+    &quot;laravel_idea.dialogs.route_server_address_settings.x&quot;: &quot;362&quot;,
+    &quot;laravel_idea.dialogs.route_server_address_settings.y&quot;: &quot;241&quot;,
+    &quot;laravel_routing.server_address&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Mes Projets/Technologie web&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;reference.webide.settings.project.settings.php.composer&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;postgresql&quot;
+    ]
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Mes Projets\Technologie web\geoapp\public\js" />
+      <recent name="C:\Mes Projets\Technologie web\geoapp\resources\views\lieux" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="Main" type="PHPUnitRunConfigurationType" factoryName="PHPUnit">
+      <TestRunner configuration_file="$PROJECT_DIR$/geoapp/phpunit.xml" scope="XML" use_alternative_configuration_file="true" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-PS-261.24374.185" />
+        <option value="bundled-php-predefined-a98d8de5180a-6bbb74dbab74-com.jetbrains.php.sharedIndexes-PS-261.24374.185" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c10da2a0-063a-4b48-9b6f-b7d583c1c9a0" name="Changes" comment="" />
+      <created>1780870548917</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1780870548917</updated>
+      <workItem from="1780870551964" duration="374000" />
+      <workItem from="1781404366932" duration="58000" />
+      <workItem from="1782351657703" duration="66000" />
+      <workItem from="1782650990212" duration="229000" />
+      <workItem from="1782738492487" duration="3032000" />
+      <workItem from="1782744706856" duration="2342000" />
+      <workItem from="1782749770436" duration="1123000" />
+      <workItem from="1782757836654" duration="673000" />
+      <workItem from="1782826497627" duration="471000" />
+      <workItem from="1782832547951" duration="3735000" />
+      <workItem from="1782959140997" duration="4036000" />
+      <workItem from="1782996528446" duration="9140000" />
+      <workItem from="1783163868570" duration="9126000" />
+      <workItem from="1783173135663" duration="43000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
