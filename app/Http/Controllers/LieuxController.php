@@ -16,6 +16,11 @@ class LieuxController extends Controller
         $lieux = Lieuxmodel::paginate(5);
         return view('lieux.index',['lieux'=>$lieux]);
     }
+    public function carte()
+    {
+        $lieux = Lieuxmodel::with('type')->get();
+        return view('lieux.carte', compact('lieux'));
+    }
 
     /**
      * Show the form for creating a new resource.
